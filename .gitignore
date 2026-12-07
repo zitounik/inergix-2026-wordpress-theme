@@ -1,0 +1,22 @@
+﻿# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# PHP / WordPress runtime
+wp-config.php
+*.log
+*.sql
+*.sql.gz
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Build/temp
+node_modules/
+vendor/
+*.zip
