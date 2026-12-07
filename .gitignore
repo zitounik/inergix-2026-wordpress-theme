@@ -16,7 +16,7 @@ wp-config.php
 *.key
 *.pem
 
-# Build/temp
-node_modules/
-vendor/
+# Build/temp (root-level only; keep assets/js/vendor)
+/node_modules/
+/vendor/
 *.zip
