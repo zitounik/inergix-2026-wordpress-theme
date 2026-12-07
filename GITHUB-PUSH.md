@@ -1,44 +1,16 @@
-# Push this folder to GitHub
+# This repository is live 🚀
 
-This folder is already a local Git repository with an initial commit on `main`.
+- Repository: https://github.com/zitounik/inergix-2026-wordpress-theme
+- Live site: https://inergix.ma/2026/
 
-## 1. Create the repository on GitHub
+It is already connected to `origin` and pushed on `main`.
 
-Create a **new empty repository** (no README, no .gitignore) on your account, for example:
-
-- Name: `inergix-2026`
-- Visibility: your choice (Private recommended)
-
-## 2. Add the remote and push
-
-Replace `<USER>` and `<REPO>` with your GitHub username and repository name:
+## Publish future changes
 
 ```bash
-git remote add origin https://github.com/<USER>/<REPO>.git
-git branch -M main
-git push -u origin main
-```
-
-If you use SSH instead of HTTPS:
-
-```bash
-git remote add origin git@github.com:<USER>/<REPO>.git
-git push -u origin main
-```
-
-## 3. Commit identity
-
-The initial commit uses a neutral local identity:
-
-```text
-INERGIX <inergix@users.noreply.github.com>
-```
-
-To use your own identity for future commits:
-
-```bash
-git config user.name "Your Name"
-git config user.email "you@example.com"
+git add -A
+git commit -m "Describe the change"
+git push
 ```
 
 ## What is included
