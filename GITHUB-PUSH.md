@@ -1,7 +1,6 @@
 # This repository is live 🚀
 
 - Repository: https://github.com/zitounik/inergix-2026-wordpress-theme
-- Live site: https://inergix.ma/2026/
 
 It is already connected to `origin` and pushed on `main`.
 
@@ -15,7 +14,7 @@ git push
 
 ## What is included
 
-Only theme code: page templates, template parts, `inc/`, CSS, JS and WooCommerce overrides.
+Only theme code: page templates, template parts, `inc/`, CSS and JavaScript.
 
 ## What is NOT included
 

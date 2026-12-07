@@ -1,8 +1,6 @@
-﻿# Inergix 2026 — WordPress / WooCommerce Theme
+﻿# Inergix 2026 — WordPress Theme
 
-Custom **Astra child theme** powering the 2026 **Inergix** website — a Moroccan IT & electronics store with a WooCommerce catalog, interactive-display (Inerboard) brand pages, use-case landing pages and hand-built homepage sections.
-
-[![Live site](https://img.shields.io/badge/Live-inergix.ma%2F2026-00AEEF?style=flat-square)](https://inergix.ma/2026/)
+Custom **WordPress theme** built as an Astra child theme for the 2026 **Inergix** website — a Moroccan IT & electronics brand with interactive-display (Inerboard) pages, use-case landing pages and hand-built homepage sections.
 
 ![Inergix 2026 homepage](docs/screenshots/homepage-desktop.png)
 
@@ -10,14 +8,14 @@ Custom **Astra child theme** powering the 2026 **Inergix** website — a Morocca
 
 This repository contains the **theme code only**: page templates, template parts, PHP includes, CSS and JavaScript. It does not include WordPress core, plugins, uploads, the database or credentials.
 
-The theme is a child of **Astra**, which keeps the site fast and upgrade-safe while giving full control over layout, product presentation and brand pages.
+The theme is a child of **Astra**, which keeps the site light and upgrade-safe while giving full control over layout, product presentation and brand pages.
 
 ## What I built
 
 - **Custom homepage** — hero slider, promo panels, Inerboard highlight band, multi-screen motion graphic, product carousels, blog and SEO blocks.
 - **Inerboard brand page** — animated banner slider, product range, features, specifications, connectivity and use-case sections.
 - **Three Inerboard use-case pages** — Enseignement, Entreprise and Formation, sharing one template and one content source.
-- **WooCommerce overrides** — shop archive, product page, cart, checkout, mini-cart and account area.
+- **Store templates** — catalog listing, product detail layout and account pages.
 - **Responsive UI** — checked at 320, 390, 768, 1024, 1496 and 2560 px with no horizontal overflow.
 - **Motion with care** — CSS/SVG motion graphics and scroll reveals with a `prefers-reduced-motion` fallback.
 - **Brand system** — navy / cyan / white palette, reusable buttons, cards, icons and section headers.
@@ -28,9 +26,9 @@ The theme is a child of **Astra**, which keeps the site fast and upgrade-safe wh
 |---|---|
 | ![Homepage desktop](docs/screenshots/homepage-desktop.png) | ![Multi-screen section](docs/screenshots/multiscreen-desktop.png) |
 
-| Inerboard page | Shop |
+| Inerboard page | Catalog |
 |---|---|
-| ![Inerboard page](docs/screenshots/inerboard-desktop.png) | ![Shop](docs/screenshots/shop-desktop.jpg) |
+| ![Inerboard page](docs/screenshots/inerboard-desktop.png) | ![Catalog](docs/screenshots/shop-desktop.jpg) |
 
 | Product page | Use case — Enseignement |
 |---|---|
@@ -46,9 +44,8 @@ The theme is a child of **Astra**, which keeps the site fast and upgrade-safe wh
 
 ## Tech stack
 
-- WordPress (Astra child theme)
+- WordPress — custom theme, Astra child
 - PHP 8.1
-- WooCommerce
 - HTML5 / CSS3 — custom properties, grid, container queries
 - Vanilla JavaScript (no framework)
 - Swiper (vendored)
@@ -58,12 +55,11 @@ The theme is a child of **Astra**, which keeps the site fast and upgrade-safe wh
 ```text
 .
 ├── assets/
-│   ├── css/            # base, header, home, shop, brand, account…
-│   └── js/             # main, shop, brand, account, Swiper
-├── inc/                # helpers, demo content, shop, brand media…
+│   ├── css/            # base, header, home, catalog, brand, account…
+│   └── js/             # main, catalog, brand, account, Swiper
+├── inc/                # helpers, demo content, media…
 ├── template-parts/
 │   └── home/           # hero, promo, compare, multiscreen, blog, seo…
-├── woocommerce/        # archive, product, cart, checkout, account overrides
 ├── front-page.php
 ├── page-inerboard.php
 ├── page-inerboard-use.php
@@ -75,7 +71,6 @@ The theme is a child of **Astra**, which keeps the site fast and upgrade-safe wh
 
 - WordPress 6.0+
 - PHP 7.4+ (built and tested on PHP 8.1)
-- WooCommerce
 - Astra parent theme
 
 ## Installation
@@ -83,7 +78,6 @@ The theme is a child of **Astra**, which keeps the site fast and upgrade-safe wh
 1. Install and activate the **Astra** parent theme.
 2. Copy this folder to `wp-content/themes/inergix/`.
 3. Activate **Inergix** in *Appearance → Themes*.
-4. Make sure WooCommerce is active for the shop templates.
 
 ## Notes
 
@@ -94,4 +88,4 @@ This is a client project published as a portfolio case study. The code is shared
 **Achraf Zitouni** — Full-Stack Developer & Web Designer
 
 - GitHub: [@zitounik](https://github.com/zitounik)
-- Live project: [inergix.ma/2026](https://inergix.ma/2026/)
+- Portfolio project: [inergix-2026-wordpress-theme](https://github.com/zitounik/inergix-2026-wordpress-theme)
